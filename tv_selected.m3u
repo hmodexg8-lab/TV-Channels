@@ -1,0 +1,47 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="RotanaKhalijia.sa" group-title="ترفيه",روتانا خليجية
+#EXTVLCOPT:http-referrer=https://rotana.net/
+https://rotana.hibridcdn.net/rotananet/khaleejiya_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-id="MBC1.ae" group-title="ترفيه",MBC 1 السعودية
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8
+#EXTINF:-1 tvg-id="MBCAction.ae" group-title="ترفيه",MBC Action
+https://shls-mbcaction-prod-dub.shahid.net/out/v1/68dd761538e5460096c42422199d050b/index.m3u8
+#EXTINF:-1 tvg-id="SpacetoonArabic.ae" group-title="أطفال",سبيستون
+#EXTVLCOPT:http-referrer=https://spacetoon.com
+https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
+#EXTINF:-1 tvg-id="MBC3.ae" group-title="أطفال",MBC 3
+https://shls-mbc3-proddub.shahid.net/out/v1/d5bbe570e1514d3d9a142657d33d85e6/index.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkArabic.ae" group-title="أطفال",كرتون نتورك بالعربية
+https://cnarabia-live.akamaized.net/linear.m3u8
+#EXTINF:-1 tvg-id="Majid.ae" group-title="أطفال",ماجد
+https://admedia-live.akamaized.net/majid/live.m3u8
+#EXTINF:-1 tvg-id="RotanaKids.sa" group-title="أطفال",روتانا كيدز
+https://rotana.hibridmedia.com/rotana/kids_dabr/playlist.m3u8
+#EXTINF:-1 tvg-id="MBC2.ae" group-title="أفلام أجنبية",MBC 2
+https://shls-mbc2-prod-dub.shahid.net/out/v1/b4befe19798745fe986f5a9bfba62126/index.m3u8
+#EXTINF:-1 tvg-id="MBCMax.ae" group-title="أفلام أجنبية",MBC Max
+https://shls-mbcmax-prod-dub.shahid.net/out/v1/13815a7cda864c249a88c38e66a2e653/index.m3u8
+#EXTINF:-1 tvg-id="Alarabiya.ae" group-title="أخبار",العربية
+https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AlHadath.sa" group-title="أخبار",الحدث
+https://live.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AlJazeera.qa" group-title="أخبار",الجزيرة
+https://live-hls-apps-aja-fa.getaj.net/AJA/index.m3u8
+#EXTINF:-1 tvg-id="AlSaudiya.sa" group-title="أخبار",السعودية الأولى
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8
+#EXTINF:-1 tvg-id="AlEkhbariya.sa" group-title="أخبار",الإخبارية السعودية
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8
+#EXTINF:-1 tvg-id="AlSouriyaTV.sy" group-title="سوريا",السورية
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8
+#EXTINF:-1 tvg-id="SyriaTV.sy" group-title="سوريا",تلفزيون سوريا
+https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="HalabTodayTV.sy" group-title="سوريا",حلب اليوم
+https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="Althania.sy" group-title="سوريا",الثانية السورية
+https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AbuDhabiTV.ae" group-title="ترفيه",أبوظبي
+https://admdn2ta.cdn.mangomolo.com/adtv/smil:adtv.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa" group-title="الحرمين",مكة المكرمة - القرآن الكريم
+https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8
+#EXTINF:-1 tvg-id="AlSunnahAlNabawiyahTV.sa" group-title="الحرمين",المدينة المنورة - السنة النبوية
+https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8
